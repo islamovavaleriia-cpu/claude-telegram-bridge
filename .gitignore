@@ -1,0 +1,17 @@
+# secrets — never commit
+.env
+*.env
+
+# runtime state (Telegram offset + Claude session id)
+state.json
+
+# incoming files from the chat
+incoming/
+
+# node
+node_modules/
+npm-debug.log*
+
+# os/editor
+.DS_Store
+*.swp
